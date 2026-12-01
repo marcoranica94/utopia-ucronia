@@ -13,7 +13,7 @@
 .uchronia-head .page-title {
   max-width: 36ch;
   margin: 0 0 1rem;
-  font: 400 clamp(2.3rem, 4.5vw, 4.8rem) / 1.1 var(--font-reading);
+  font: 400 clamp(2rem, 3.8vw, 3.8rem) / 1.1 var(--font-reading);
   letter-spacing: -0.045em;
   text-wrap: balance;
 }
@@ -340,7 +340,7 @@ body.reader-drawer-open {
   width: 100%;
   max-width: none;
   margin-top: 2rem;
-  font: 400 clamp(1.12rem, 0.3vw + 1rem, 1.38rem) / 1.85 var(--font-reading);
+  font: 400 clamp(1.02rem, 0.25vw + 0.94rem, 1.2rem) / 1.75 var(--font-reading);
   overflow-wrap: anywhere;
 }
 .reading-copy [id],
@@ -389,12 +389,15 @@ body.reader-drawer-open {
   margin-bottom: 0;
 }
 .entry {
-  margin: 2rem 0;
+  margin: 0.9rem 0;
+}
+.entry > :last-child {
+  margin-bottom: 0;
 }
 .entry-date {
   display: block;
-  margin: 0 0 0.4rem;
-  font: 600 1.2rem / 1.5 var(--font-ui);
+  margin: 0 0 0.15rem;
+  font: 600 1.05rem / 1.5 var(--font-ui);
   color: var(--accent);
 }
 .entry-sep,
